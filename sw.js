@@ -1,4 +1,4 @@
-const revision='5b4f580e9ab578',assets=["index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"]
+const revision='fb9e48fa08cb9e',assets=["index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"]
 const root=self.registration.scope,prefix='juandr:'+root+':',cacheName=prefix+revision
 self.addEventListener('install',e=>e.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(assets.map(file=>new Request(new URL(file,root),{cache:'reload'}))))))
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
